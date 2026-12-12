@@ -1,0 +1,55 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad Umar Gambo 81431 | Portfolio Website</title>
+<meta name="description" content="Portfolio of Muhammad Umar Gambo, showcasing frontend development projects.">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style type="text/tailwindcss">
+@layer components {
+.site-nav { @apply bg-slate-900 text-white flex flex-wrap items-center justify-between px-8 py-5; }
+.site-nav a { @apply text-sky-300 hover:text-white mx-3; }
+.hero { @apply bg-slate-900 text-white px-8 py-24 text-center; }
+.hero h1 { @apply text-5xl md:text-7xl font-bold mb-6; }
+.hero p { @apply text-xl md:text-2xl text-slate-300; }
+.projects { @apply bg-slate-900 px-8 py-16 text-white; }
+.project-grid { @apply mx-auto grid max-w-6xl grid-cols-1 md:grid-cols-3 gap-8; }
+.project-card { @apply rounded-xl bg-slate-800 p-6; }
+.project-card h3 { @apply text-2xl text-sky-300 mb-3; }
+.project-card p { @apply text-slate-300 mb-5; }
+.project-card a { @apply text-sky-300 underline; }
+}
+</style>
+</head>
+<body>
+<nav class="site-nav">
+<strong>Muhammad Umar Gambo</strong>
+<div>
+<a href="index.html">Home</a>
+<a href="index-1.html">Portfolio</a>
+<a href="store/index.html">Store</a>
+<a href="privacy.html">Privacy</a>
+</div>
+</nav>
+<header class="hero">
+<h1>Muhammad Umar Gambo</h1>
+<p>Frontend Developer | Computer Science Student</p>
+<p class="mt-5">Welcome to my portfolio. Explore my recent development projects.</p>
+</header>
+<main class="projects">
+<h2 class="text-4xl text-center mb-12">Recent Projects</h2>
+<div class="project-grid">
+<article class="project-card"><h3>Crypto Wallet</h3><p>A responsive cryptocurrency dashboard demonstration.</p><a href="crypto-wallet/index.html">View project</a></article>
+<article class="project-card"><h3>Fashion</h3><p>A fashion retailer website with video and product sections.</p><a href="fashion/index.html">View project</a></article>
+<article class="project-card"><h3>Smoothies</h3><p>A smoothie website with colourful sections and images.</p><a href="smoothies/index.html">View project</a></article>
+<article class="project-card"><h3>Multi-column</h3><p>A multi-column responsive web layout.</p><a href="project-multi-column/index.html">View project</a></article>
+<article class="project-card"><h3>Hero Block Gallery</h3><p>A collection of five hero block designs.</p><a href="project-hero/index-1.html">View project</a></article>
+<article class="project-card"><h3>Amazon Store</h3><p>An online book store interface demonstration.</p><a href="store/index.html">View project</a></article>
+</div>
+</main>
+<footer class="bg-slate-950 text-white text-center p-8">
+<p>Muhammad Umar Gambo | Student ID: 81431</p>
+</footer>
+</body>
+</html>
